@@ -47,9 +47,11 @@
 - 章节归类参考：[萌娘百科 Phigros 曲目列表](https://mzh.moegirl.org.cn/Phigros/曲目列表) 及官方更新记录
 - 主线/支线/精选集划分参考：[Phigros Fandom 章节列表](https://phigros.fandom.com/zh/wiki/章节列表)
 
-## 下载站
+## 在线下载站
 
-配套在线下载站（支持 Gitee 在线下载与本地数据源双模式），见分卷仓库 README 中的链接。
+- **GitHub Pages**：https://wlfzawa.github.io/Phigros_PEZ_Site/
+- 支持三种下载方式：GitHub 在线、Gitee 镜像（国内更快）、本地数据源
+- 可按曲名/曲师搜索，按章节、难度筛选，按章节顺序/曲名/定数排序
 
 ## 说明
 
